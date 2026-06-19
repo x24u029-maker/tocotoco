@@ -25,6 +25,43 @@ Gemini API
 ↓
 結果表示
 
+## 実行方法
+
+本アプリケーションは Java Webアプリケーションとして作成しており、
+Eclipse IDE + Apache Tomcat環境で動作確認しています。
+
+### 必要環境
+
+- Java JDK 21
+- Eclipse IDE
+- Apache Tomcat 11
+- Webブラウザ（Google Chrome推奨）
+
+### 起動手順
+
+1. リポジトリをダウンロードします。
+
+2. Eclipseを起動します。
+
+3. 
+`File > Import > Existing Projects into Workspace`
+からプロジェクトをインポートします。
+
+4. Tomcat 11をEclipseへ登録します。
+
+5. プロジェクトをTomcatサーバーへ追加します。
+
+6. Tomcatを起動します。
+
+7. 以下のURLへアクセスします。
+
+http://localhost:8080/tocotoco/
+
+### 注意事項
+
+- 現在はEclipse + Tomcat環境での動作を前提としています。
+- 環境によってはプロジェクト設定やサーバー設定の変更が必要になる場合があります。
+
 ## 使用技術
 
 ### フロントエンド
